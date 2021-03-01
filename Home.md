@@ -4,12 +4,12 @@ Live: [Vision](https://github.com/jsadsad/)
 
 ## Design Documents
 
-* [MVP List](https://github.com/jsadsad)
+* [Architecture and Technologies](https://github.com/jsadsad/Vision/wiki/Architecture-and-Technologies)
 
-* [Schema](https://github.com/jsadsad)
+* [Background](https://github.com/jsadsad/Vision/wiki/Background)
 
-* [Sample State](https://github.com/jsadsad)
+* [Functionality & MVP](https://github.com/jsadsad/Vision/wiki/Functionality-&-MVP)
 
-* [Backend Routes](https://github.com/jsadsad)
+* [Implementation Timeline](https://github.com/jsadsad/Vision/wiki/Implementation-Timeline)
 
-* [Frontend Routes](https://github.com/jsadsad)
+* [Wireframes](https://github.com/jsadsad/Vision/wiki/Wireframes)
