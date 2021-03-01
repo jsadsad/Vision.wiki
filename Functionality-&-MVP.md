@@ -2,7 +2,7 @@
 
 * View timeline and see release dates of MCU movies.
 * Scroll between graphs and read relevant information.
-* Interact with icons and perform visual changing actions.
+* Interact with icons and perform animation
 
 ### In addition, this project will include:
 
